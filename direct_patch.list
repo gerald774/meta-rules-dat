@@ -11,3 +11,6 @@ DOMAIN-SUFFIX,ess-apple.com.akadns.net
 
 # obs 需要直连访问
 DOMAIN-SUFFIX, obsproject.com
+
+# 扬帆云订阅下载域名，有的时候走代理会出现证书错误
+DOMAIN-SUFFIX, yfsbbb.net
