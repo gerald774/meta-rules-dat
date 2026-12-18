@@ -5,6 +5,7 @@
 
 # 富途牛牛打开的时候如果检测到是国内 IP 会显示不提供服务的页面
 DOMAIN,www.futunn.com
+DOMAIN,static.futunn.com
 
 # vscode 从国内 cdn 下载超级慢
 DOMAIN,vscode.download.prss.microsoft.com
